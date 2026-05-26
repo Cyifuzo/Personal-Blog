@@ -172,7 +172,7 @@ export const Contact: React.FC = () => {
                       required
                       value={formData.name}
                       onChange={handleChange}
-                      placeholder="Anabelle"
+                      placeholder="Names"
                       disabled={isSending}
                       className="w-full px-4 py-3 rounded-xl border border-pink-100 dark:border-zinc-800 dark:bg-zinc-950/60 text-zinc-800 dark:text-zinc-200 text-sm focus:outline-none focus:border-pink-300 dark:focus:border-purple-800 transition-all"
                     />
@@ -188,7 +188,7 @@ export const Contact: React.FC = () => {
                       required
                       value={formData.email}
                       onChange={handleChange}
-                      placeholder="name@domain.com"
+                      placeholder="email@gmail.com"
                       disabled={isSending}
                       className="w-full px-4 py-3 rounded-xl border border-pink-100 dark:border-zinc-800 dark:bg-zinc-950/60 text-zinc-800 dark:text-zinc-200 text-sm focus:outline-none focus:border-pink-300 dark:focus:border-purple-800 transition-all"
                     />
